@@ -276,6 +276,19 @@ Example:
 ![Store Owner Dashboard](screenshots/store-owner-dashboard.png)
 ```
 
+
+## Screenshots
+
+![Login](screenshots/login.png)
+
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+![Store Listing](screenshots/store-list.png)
+
+![Store Owner Dashboard](screenshots/store-owner-dashboard.png)
+
+
+
 ## Future Improvements
 
 - Docker support
